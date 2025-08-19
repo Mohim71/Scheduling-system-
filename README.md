@@ -1,5 +1,14 @@
 # Pydon-Schedular — CSP-Based Course Timetable Scheduler
 
+[![GitHub release](https://img.shields.io/github/v/release/Mohim71/Scheduling-system-)](https://github.com/Mohim71/Scheduling-system-/releases)
+[![License](https://img.shields.io/github/license/Mohim71/Scheduling-system-)](https://github.com/Mohim71/Scheduling-system-/blob/main/LICENSE)
+[![Made with Python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/)
+
+A lightweight Flask web app that assembles a conflict-free course timetable using a Constraint Satisfaction Problem (CSP) model.
+
+
+# Pydon-Schedular — CSP-Based Course Timetable Scheduler
+
 A lightweight Flask web app that assembles a conflict-free course timetable using a Constraint Satisfaction Problem (CSP) model.
 
 
