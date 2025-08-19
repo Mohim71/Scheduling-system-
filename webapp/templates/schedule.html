@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Timetable Results</title>
+  <style>
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #666; padding: 8px; text-align: center; }
+    th { background: #eee; }
+  </style>
+</head>
+<body>
+  <h1>Generated Timetable</h1>
+
+  <h3>Statistics</h3>
+  <ul>
+    <li>Solve time: {{ stats.time_sec }} seconds</li>
+  </ul>
+
+  <h3>Schedule (slots ↓, rooms →)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Slot \ Room</th>
+        {% for room in room_list %}
+          <th>{{ room }}</th>
+        {% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for slot, rooms in timetable.items()|sort %}
+        <tr>
+          <th>Slot {{ slot }}</th>
+          {% for room in room_list %}
+            <td>{{ rooms.get(room, "") }}</td>
+          {% endfor %}
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <p><a href="/">← Back</a></p>
+</body>
+</html>

@@ -1,0 +1,6 @@
+RoomID,Capacity,IsLab
+R1,30,False
+R2,25,True
+R3,40,False
+R4,20,True
+R5,50,False
